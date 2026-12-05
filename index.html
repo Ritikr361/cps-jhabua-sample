@@ -163,8 +163,10 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .day .tall{position:static;max-height:360px}
 }
 @media(max-width:640px){
- .hero{min-height:auto}.hero:before{background:linear-gradient(0deg,rgba(13,48,24,.96) 45%,rgba(13,48,24,.35))}
- .hero .in{padding-block:200px 32px}
+ .hero{min-height:auto;display:block}.hero:before,.rays{display:none}
+ .hero>img{position:relative;height:auto;aspect-ratio:4/3;object-position:center 62%}
+ .hero .in{padding-block:26px 32px;background:var(--g2)}
+ .hero h1{font-size:40px}
  .facts .in{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border:0}
  .list,.row{grid-template-columns:minmax(0,1fr)}
  .collage{padding:0 24px 50px 0}
